@@ -33,7 +33,7 @@
 ### Capture the Flag (CTF)
 
 - **PicoCTF** – Participated in various challenges to strengthen practical skills in reverse engineering, web exploitation, and cryptography.
-  Profile: [https://play.picoctf.org/users/devtz007](https://play.picoctf.org/users/devtz007)
+  Profile: [https://learn.cylabacademy.org/users/devtz007](https://learn.cylabacademy.org/users/devtz007)
 
 ### Learning Platforms
 
